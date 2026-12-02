@@ -15,7 +15,15 @@ git config --global user.name "cristiankaiquemendes-dev"
 
 <!-- É importante estar conectado no github para o sistema permitir atualização. -->
 
-## ROTINA PARA ATUALIZAR O REPOSITÓRIO
+## ROTINA PARA ATUALIZAR O REPOSITÓRIO (ENVIO)
 git add .
 git commit -m "aula 1"
 git push
+
+## ROTINA PARA ATUALIZAR LOCAL (DOWNLOAD)
+git pull origin main
+
+o main é a branch principal do repositório
+
+## USO DE BRANCH
+git branch
