@@ -1,0 +1,8 @@
+print("="*35)
+print("GERENCIAMENTO DE ESTOQUE")
+print("1- Cadastrar produto")
+print("2- Listar produtos")
+print("3- Pesquisar produto\n4- Alterar produto")
+print(" Saída de produtos")
+print("5- Entrada de produtos\n6- Saída de estoque\n7- Relatórios\n0- Sair ")
+print("="*35)
