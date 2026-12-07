@@ -1,0 +1,8 @@
+INÍCIO
+ 
+ESCREVA "Receber cliente"
+ESCREVA "Identificar necessidade"
+ESCREVA "Registrar atendimento"
+ESCREVA "Encerrar atendimento"
+
+FIM

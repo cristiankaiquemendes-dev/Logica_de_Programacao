@@ -1,0 +1,8 @@
+INÍCIO
+
+ DEFINIR preco = 50
+ DEFINIR quantidade = 3
+ CALCULAR total = preco * quantidade
+ ESCREVA total
+
+FIM

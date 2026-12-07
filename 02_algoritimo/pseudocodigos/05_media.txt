@@ -1,0 +1,6 @@
+INÍCIO
+ DEFINIR notal = 8
+ DEFINIR nota2 = 6
+ CALCULAR media = (nota1 + nota2) / 2
+ ESCREVA media
+FIM
