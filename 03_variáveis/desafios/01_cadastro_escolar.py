@@ -1,0 +1,10 @@
+nome = input("Digite o seu nome: ")
+serie = input("Digite sua série: ")
+turno = input("Digite seu turno: ")
+
+print("="*40)
+print("\nCADASTRO DO ALUNO")
+print("="*40)
+print("Nome: ", nome)
+print("Série: ", serie)
+print("Turno", turno)
