@@ -4,7 +4,7 @@ if temperatura < 20:
 elif temperatura >= 20 - 30:
     print("Agradável")
 
-elif temperatura >= 30:
+elif temperatura < 30:
     print("quente")
 
 else:
